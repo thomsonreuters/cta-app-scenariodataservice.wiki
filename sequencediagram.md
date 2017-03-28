@@ -1,5 +1,5 @@
 # Scenario DataService for Compass Test Automation
-[Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-scenario dataservice/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) | [Sequence Diagrams](sequencdiagram)
+[Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-scenariodataservice/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) | [Sequence Diagrams](sequencdiagram)
 
 ## Sequence Diagram
 * [Create Scenario](#create-scenario)
