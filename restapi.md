@@ -1,7 +1,7 @@
 # Scenario DataService for Compass Test Automation
-[Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-scenariodataservice/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) | [Sequence Diagrams](sequencdiagram)
+[Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-scenario dataservice/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) | [Sequence Diagrams](sequencdiagram)
 
-## Scenario Data Service Application Program Interface
+##Scenario Data Service Application Program Interface
 
 **Rest API**
 
@@ -11,7 +11,7 @@
 * [Delete an Scenario](#delete-an-scenario)
 * [Cancel an Scenario](#cancel-an-scenario)
 
-### Create a [Scenario](DATAMODEL.md)
+#### Create a [Scenario](DATAMODEL.md)
 **Request**
 ```javasript
 POST /scenarios
