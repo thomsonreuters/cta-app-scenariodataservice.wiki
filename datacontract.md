@@ -9,7 +9,7 @@
 {
     "id": String,
     "nature": {
-        "type": "scenario",
+        "type": "scenarios",
         "quality": "creation"
       },
     "payload": {
