@@ -15,8 +15,7 @@ A [Configuration](configuration)is the agreement of functional units according t
 The [Document](document) associated with a software project and the system being.
 
 ### Sequence Diagram
-A [Sequence Diagrams](sequenced
-iagram) is an interaction diagram that shows how objects operate with one another and in what order.
+A [Sequence Diagrams](sequencediagram) is an interaction diagram that shows how objects operate with one another and in what order.
 
 
 ------
